@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T12:48:00.441Z",
+  "lastUpdated": "2026-11-29T13:04:37.902Z",
   "repos": [
     {
       "id": 944608309,
@@ -611,45 +611,6 @@
     "calendar": {
       "totalContributions": 3950,
       "weeks": [
-        {
-          "days": [
-            {
-              "date": "2025-11-23",
-              "count": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-11-24",
-              "count": 81,
-              "color": "#40c463"
-            },
-            {
-              "date": "2025-11-25",
-              "count": 29,
-              "color": "#9be9a8"
-            },
-            {
-              "date": "2025-11-26",
-              "count": 38,
-              "color": "#9be9a8"
-            },
-            {
-              "date": "2025-11-27",
-              "count": 9,
-              "color": "#9be9a8"
-            },
-            {
-              "date": "2025-11-28",
-              "count": 6,
-              "color": "#9be9a8"
-            },
-            {
-              "date": "2025-11-29",
-              "count": 0,
-              "color": "#ebedf0"
-            }
-          ]
-        },
         {
           "days": [
             {
@@ -2673,6 +2634,15 @@
             },
             {
               "date": "2026-11-28",
+              "count": 0,
+              "color": "#ebedf0"
+            }
+          ]
+        },
+        {
+          "days": [
+            {
+              "date": "2026-11-29",
               "count": 0,
               "color": "#ebedf0"
             }
