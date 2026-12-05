@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T05:01:32.475Z",
+  "lastUpdated": "2026-12-05T13:05:22.346Z",
   "repos": [
     {
       "id": 944608309,
@@ -8,12 +8,12 @@
       "html_url": "https://github.com/bahakizil/Smart-Traffic-Analysis-With-Yolo",
       "homepage": null,
       "language": "Python",
-      "stargazers_count": 32,
+      "stargazers_count": 31,
       "forks_count": 12,
-      "watchers_count": 32,
+      "watchers_count": 31,
       "topics": [],
       "created_at": "2025-03-07T16:43:35Z",
-      "updated_at": "2026-08-28T11:58:00Z"
+      "updated_at": "2026-12-05T11:49:41Z"
     },
     {
       "id": 944593803,
@@ -22,12 +22,12 @@
       "html_url": "https://github.com/bahakizil/Vehicle_Detection",
       "homepage": null,
       "language": "Python",
-      "stargazers_count": 24,
+      "stargazers_count": 23,
       "forks_count": 11,
-      "watchers_count": 24,
+      "watchers_count": 23,
       "topics": [],
       "created_at": "2025-03-07T16:13:03Z",
-      "updated_at": "2026-06-12T11:11:18Z"
+      "updated_at": "2026-12-05T11:49:44Z"
     },
     {
       "id": 934368810,
@@ -2668,6 +2668,11 @@
             },
             {
               "date": "2026-12-04",
+              "count": 0,
+              "color": "#ebedf0"
+            },
+            {
+              "date": "2026-12-05",
               "count": 0,
               "color": "#ebedf0"
             }
